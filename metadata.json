@@ -1,0 +1,6 @@
+{
+  "name": "HealthGuard AI",
+  "description": "Smart healthcare assistance and diabetes risk estimation platform powered by a real Pima Indians Diabetes Logistic Regression model and multilingual Gemini health education assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
